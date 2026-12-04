@@ -1,18 +1,8 @@
 let works=[];
 fetch('/works.json').then(r=>r.json()).then(d=>works=d).catch(()=>{});
-const reel=document.querySelector('#reel'),sound=document.querySelector('#sound');
-sound.addEventListener('click',()=>{reel.muted=!reel.muted;if(!reel.muted){reel.currentTime=0;reel.play().catch(()=>{});}sound.setAttribute('aria-pressed',String(!reel.muted));sound.textContent=reel.muted?'소리 켜기':'소리 끄기';});
-if(matchMedia('(prefers-reduced-motion:reduce)').matches){reel.removeAttribute('autoplay');reel.pause();}
-
-// 썸네일에 마우스를 올리면 무음 미리보기
-const hover=matchMedia('(hover:hover)').matches;
-document.querySelectorAll('.thumb').forEach(t=>{
- const v=t.querySelector('video');
- if(hover){
-  t.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.play().then(()=>t.classList.add('on')).catch(()=>{});});
-  t.addEventListener('mouseleave',()=>{v.pause();t.classList.remove('on');});
- }
- t.addEventListener('click',()=>open(t.dataset.id,t));
+const reel=document.querySelector('#reel');
+document.querySelectorAll('.thumb').forEach(button=>{
+ button.addEventListener('click',()=>open(button.dataset.id,button));
 });
 
 const dlg=document.querySelector('#player'),pv=document.querySelector('#pv');let back;
@@ -27,7 +17,7 @@ function open(id,from){
 }
 document.querySelector('#close').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
-dlg.addEventListener('close',()=>{pv.pause();pv.removeAttribute('src');pv.load();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)reel.play().catch(()=>{});back?.focus();});
+dlg.addEventListener('close',()=>{pv.pause();pv.removeAttribute('src');pv.load();back?.focus();});
 
 // 첫 화면을 지나면 떠 있는 문의 버튼
 const fl=document.querySelector('.float');

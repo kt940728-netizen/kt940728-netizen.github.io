@@ -9,7 +9,7 @@
     "originalDuration": 64,
     "audio": true,
     "video": "media/report.mp4",
-    "poster": "media/report.jpg"
+    "poster": "media/report.jpg?v=facefree1"
   },
   {
     "id": "ad1",
@@ -21,7 +21,7 @@
     "originalDuration": 25.8,
     "audio": true,
     "video": "media/ad1.mp4",
-    "poster": "media/ad1.jpg"
+    "poster": "media/ad1.jpg?v=facefree1"
   },
   {
     "id": "ad2",
@@ -33,7 +33,7 @@
     "originalDuration": 23.57,
     "audio": true,
     "video": "media/ad2.mp4",
-    "poster": "media/ad2.jpg"
+    "poster": "media/ad2.jpg?v=facefree1"
   },
   {
     "id": "drama",
@@ -45,7 +45,7 @@
     "originalDuration": 60.88,
     "audio": true,
     "video": "media/drama.mp4",
-    "poster": "media/drama.jpg"
+    "poster": "media/drama.jpg?v=facefree1"
   },
   {
     "id": "movie1",
@@ -57,7 +57,7 @@
     "originalDuration": 71.67,
     "audio": true,
     "video": "media/movie1.mp4",
-    "poster": "media/movie1.jpg"
+    "poster": "media/movie1.jpg?v=facefree1"
   },
   {
     "id": "movie2",
@@ -69,7 +69,7 @@
     "originalDuration": 51.29,
     "audio": true,
     "video": "media/movie2.mp4",
-    "poster": "media/movie2.jpg"
+    "poster": "media/movie2.jpg?v=facefree1"
   },
   {
     "id": "cooking",
@@ -81,7 +81,7 @@
     "originalDuration": 30.6,
     "audio": true,
     "video": "media/cooking.mp4",
-    "poster": "media/cooking.jpg"
+    "poster": "media/cooking.jpg?v=facefree1"
   },
   {
     "id": "japan",
@@ -93,7 +93,7 @@
     "originalDuration": 30.73,
     "audio": true,
     "video": "media/japan.mp4",
-    "poster": "media/japan.jpg"
+    "poster": "media/japan.jpg?v=facefree1"
   },
   {
     "id": "news",
@@ -105,7 +105,7 @@
     "originalDuration": 38.67,
     "audio": true,
     "video": "media/news.mp4",
-    "poster": "media/news.jpg"
+    "poster": "media/news.jpg?v=facefree1"
   },
   {
     "id": "villain",
@@ -117,7 +117,7 @@
     "originalDuration": 50.53,
     "audio": true,
     "video": "media/villain.mp4",
-    "poster": "media/villain.jpg"
+    "poster": "media/villain.jpg?v=facefree1"
   },
   {
     "id": "mistake",
@@ -129,7 +129,7 @@
     "originalDuration": 53.73,
     "audio": true,
     "video": "media/mistake.mp4",
-    "poster": "media/mistake.jpg"
+    "poster": "media/mistake.jpg?v=facefree1"
   },
   {
     "id": "variety2",
@@ -141,7 +141,7 @@
     "originalDuration": 43.33,
     "audio": true,
     "video": "media/variety2.mp4",
-    "poster": "media/variety2.jpg"
+    "poster": "media/variety2.jpg?v=facefree1"
   },
   {
     "id": "wanko",
@@ -153,7 +153,7 @@
     "originalDuration": 6.13,
     "audio": true,
     "video": "media/wanko.mp4",
-    "poster": "media/wanko.jpg"
+    "poster": "media/wanko.jpg?v=facefree1"
   },
   {
     "id": "animal",
@@ -165,7 +165,7 @@
     "originalDuration": 39.33,
     "audio": true,
     "video": "media/animal.mp4",
-    "poster": "media/animal.jpg"
+    "poster": "media/animal.jpg?v=facefree1"
   },
   {
     "id": "talk",
@@ -177,7 +177,7 @@
     "originalDuration": 326.74,
     "audio": false,
     "video": "media/talk.mp4",
-    "poster": "media/talk.jpg"
+    "poster": "media/talk.jpg?v=facefree1"
   },
   {
     "id": "clinic",
@@ -189,7 +189,7 @@
     "originalDuration": 530,
     "audio": true,
     "video": "media/clinic.mp4",
-    "poster": "media/clinic.jpg"
+    "poster": "media/clinic.jpg?v=facefree1"
   },
   {
     "id": "bio",
@@ -201,7 +201,7 @@
     "originalDuration": 145.47,
     "audio": false,
     "video": "media/bio.mp4",
-    "poster": "media/bio.jpg"
+    "poster": "media/bio.jpg?v=facefree1"
   },
   {
     "id": "medicalguide",
@@ -213,7 +213,7 @@
     "originalDuration": 82.68,
     "audio": false,
     "video": "media/medicalguide.mp4",
-    "poster": "media/medicalguide.jpg"
+    "poster": "media/medicalguide.jpg?v=facefree1"
   },
   {
     "id": "craft",
@@ -225,7 +225,7 @@
     "originalDuration": 195.77,
     "audio": false,
     "video": "media/craft.mp4",
-    "poster": "media/craft.jpg"
+    "poster": "media/craft.jpg?v=facefree1"
   },
   {
     "id": "convention",
@@ -237,7 +237,7 @@
     "originalDuration": 197.53,
     "audio": true,
     "video": "media/convention.mp4",
-    "poster": "media/convention.jpg"
+    "poster": "media/convention.jpg?v=facefree1"
   },
   {
     "id": "plush",
@@ -249,7 +249,7 @@
     "originalDuration": 60.12,
     "audio": true,
     "video": "media/plush.mp4",
-    "poster": "media/plush.jpg"
+    "poster": "media/plush.jpg?v=facefree1"
   },
   {
     "id": "leather",
@@ -261,6 +261,6 @@
     "originalDuration": 60.17,
     "audio": true,
     "video": "media/leather.mp4",
-    "poster": "media/leather.jpg"
+    "poster": "media/leather.jpg?v=facefree1"
   }
 ]
