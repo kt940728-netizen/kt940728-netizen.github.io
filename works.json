@@ -8,8 +8,8 @@
     "duration": 64,
     "originalDuration": 64,
     "audio": true,
-    "video": "media/report.mp4",
-    "poster": "media/report.jpg?v=scene1"
+    "video": "media/report.mp4?v=mosaic1",
+    "poster": "media/report.jpg?v=mosaic1"
   },
   {
     "id": "ad1",
@@ -20,8 +20,8 @@
     "duration": 25.8,
     "originalDuration": 25.8,
     "audio": true,
-    "video": "media/ad1.mp4",
-    "poster": "media/ad1.jpg?v=scene1"
+    "video": "media/ad1.mp4?v=mosaic1",
+    "poster": "media/ad1.jpg?v=mosaic1"
   },
   {
     "id": "ad2",
@@ -32,8 +32,8 @@
     "duration": 23.57,
     "originalDuration": 23.57,
     "audio": true,
-    "video": "media/ad2.mp4",
-    "poster": "media/ad2.jpg?v=scene1"
+    "video": "media/ad2.mp4?v=mosaic1",
+    "poster": "media/ad2.jpg?v=mosaic1"
   },
   {
     "id": "drama",
@@ -44,8 +44,8 @@
     "duration": 60.88,
     "originalDuration": 60.88,
     "audio": true,
-    "video": "media/drama.mp4",
-    "poster": "media/drama.jpg?v=scene1"
+    "video": "media/drama.mp4?v=mosaic1",
+    "poster": "media/drama.jpg?v=mosaic1"
   },
   {
     "id": "movie1",
@@ -56,8 +56,8 @@
     "duration": 71.67,
     "originalDuration": 71.67,
     "audio": true,
-    "video": "media/movie1.mp4",
-    "poster": "media/movie1.jpg?v=scene1"
+    "video": "media/movie1.mp4?v=mosaic1",
+    "poster": "media/movie1.jpg?v=mosaic1"
   },
   {
     "id": "movie2",
@@ -68,8 +68,8 @@
     "duration": 51.29,
     "originalDuration": 51.29,
     "audio": true,
-    "video": "media/movie2.mp4",
-    "poster": "media/movie2.jpg?v=scene1"
+    "video": "media/movie2.mp4?v=mosaic1",
+    "poster": "media/movie2.jpg?v=mosaic1"
   },
   {
     "id": "cooking",
@@ -80,8 +80,8 @@
     "duration": 30.6,
     "originalDuration": 30.6,
     "audio": true,
-    "video": "media/cooking.mp4",
-    "poster": "media/cooking.jpg?v=scene1"
+    "video": "media/cooking.mp4?v=mosaic1",
+    "poster": "media/cooking.jpg?v=mosaic1"
   },
   {
     "id": "japan",
@@ -92,8 +92,8 @@
     "duration": 30.73,
     "originalDuration": 30.73,
     "audio": true,
-    "video": "media/japan.mp4",
-    "poster": "media/japan.jpg?v=scene1"
+    "video": "media/japan.mp4?v=mosaic1",
+    "poster": "media/japan.jpg?v=mosaic1"
   },
   {
     "id": "news",
@@ -104,8 +104,8 @@
     "duration": 38.67,
     "originalDuration": 38.67,
     "audio": true,
-    "video": "media/news.mp4",
-    "poster": "media/news.jpg?v=scene1"
+    "video": "media/news.mp4?v=mosaic1",
+    "poster": "media/news.jpg?v=mosaic1"
   },
   {
     "id": "villain",
@@ -116,8 +116,8 @@
     "duration": 50.53,
     "originalDuration": 50.53,
     "audio": true,
-    "video": "media/villain.mp4",
-    "poster": "media/villain.jpg?v=scene1"
+    "video": "media/villain.mp4?v=mosaic1",
+    "poster": "media/villain.jpg?v=mosaic1"
   },
   {
     "id": "mistake",
@@ -128,8 +128,8 @@
     "duration": 53.73,
     "originalDuration": 53.73,
     "audio": true,
-    "video": "media/mistake.mp4",
-    "poster": "media/mistake.jpg?v=scene1"
+    "video": "media/mistake.mp4?v=mosaic1",
+    "poster": "media/mistake.jpg?v=mosaic1"
   },
   {
     "id": "variety2",
@@ -140,8 +140,8 @@
     "duration": 43.33,
     "originalDuration": 43.33,
     "audio": true,
-    "video": "media/variety2.mp4",
-    "poster": "media/variety2.jpg?v=scene1"
+    "video": "media/variety2.mp4?v=mosaic1",
+    "poster": "media/variety2.jpg?v=mosaic1"
   },
   {
     "id": "wanko",
@@ -152,8 +152,8 @@
     "duration": 6.13,
     "originalDuration": 6.13,
     "audio": true,
-    "video": "media/wanko.mp4",
-    "poster": "media/wanko.jpg?v=scene1"
+    "video": "media/wanko.mp4?v=mosaic1",
+    "poster": "media/wanko.jpg?v=mosaic1"
   },
   {
     "id": "animal",
@@ -164,8 +164,8 @@
     "duration": 39.33,
     "originalDuration": 39.33,
     "audio": true,
-    "video": "media/animal.mp4",
-    "poster": "media/animal.jpg?v=scene1"
+    "video": "media/animal.mp4?v=mosaic1",
+    "poster": "media/animal.jpg?v=mosaic1"
   },
   {
     "id": "talk",
@@ -176,8 +176,8 @@
     "duration": 45,
     "originalDuration": 326.74,
     "audio": false,
-    "video": "media/talk.mp4",
-    "poster": "media/talk.jpg?v=scene1"
+    "video": "media/talk.mp4?v=mosaic1",
+    "poster": "media/talk.jpg?v=mosaic1"
   },
   {
     "id": "clinic",
@@ -188,8 +188,8 @@
     "duration": 14,
     "originalDuration": 530,
     "audio": true,
-    "video": "media/clinic.mp4",
-    "poster": "media/clinic.jpg?v=scene1"
+    "video": "media/clinic.mp4?v=mosaic1",
+    "poster": "media/clinic.jpg?v=mosaic1"
   },
   {
     "id": "bio",
@@ -200,8 +200,8 @@
     "duration": 25,
     "originalDuration": 145.47,
     "audio": false,
-    "video": "media/bio.mp4",
-    "poster": "media/bio.jpg?v=scene1"
+    "video": "media/bio.mp4?v=mosaic1",
+    "poster": "media/bio.jpg?v=mosaic1"
   },
   {
     "id": "medicalguide",
@@ -212,8 +212,8 @@
     "duration": 26,
     "originalDuration": 82.68,
     "audio": false,
-    "video": "media/medicalguide.mp4",
-    "poster": "media/medicalguide.jpg?v=scene1"
+    "video": "media/medicalguide.mp4?v=mosaic1",
+    "poster": "media/medicalguide.jpg?v=mosaic1"
   },
   {
     "id": "craft",
@@ -224,8 +224,8 @@
     "duration": 36,
     "originalDuration": 195.77,
     "audio": false,
-    "video": "media/craft.mp4",
-    "poster": "media/craft.jpg?v=scene1"
+    "video": "media/craft.mp4?v=mosaic1",
+    "poster": "media/craft.jpg?v=mosaic1"
   },
   {
     "id": "convention",
@@ -236,8 +236,8 @@
     "duration": 40,
     "originalDuration": 197.53,
     "audio": true,
-    "video": "media/convention.mp4",
-    "poster": "media/convention.jpg?v=scene1"
+    "video": "media/convention.mp4?v=mosaic1",
+    "poster": "media/convention.jpg?v=mosaic1"
   },
   {
     "id": "plush",
@@ -248,8 +248,8 @@
     "duration": 38,
     "originalDuration": 60.12,
     "audio": true,
-    "video": "media/plush.mp4",
-    "poster": "media/plush.jpg?v=scene1"
+    "video": "media/plush.mp4?v=mosaic1",
+    "poster": "media/plush.jpg?v=mosaic1"
   },
   {
     "id": "leather",
@@ -260,7 +260,7 @@
     "duration": 34,
     "originalDuration": 60.17,
     "audio": true,
-    "video": "media/leather.mp4",
-    "poster": "media/leather.jpg?v=scene1"
+    "video": "media/leather.mp4?v=mosaic1",
+    "poster": "media/leather.jpg?v=mosaic1"
   }
 ]
